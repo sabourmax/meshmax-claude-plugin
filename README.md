@@ -2,13 +2,13 @@
 
 MeshMAX is a 3D and AR studio that runs in the browser. This plugin connects Claude to your open MeshMAX Studio and
 teaches it how a 3D artist works there, so a request in a chat becomes a finished result: a detailed model, a product
-configurator, a scroll story, or a web page with your 3D on it.
+configurator, a scroll story, a web page with your 3D on it, or a furnished house from a floor plan.
 
 ## What is in it
 
 - **The MeshMAX connector** — the MeshMAX MCP server at `https://api.meshmax.app/mcp`. Claude works on the project open
   in your Studio: what it changes appears in your viewport, and one Ctrl+Z takes a whole request back.
-- **Four skills** that Claude uses by itself when a request fits:
+- **Five skills** that Claude uses by itself when a request fits:
 
 | Skill | Claude uses it when you ask for |
 |---|---|
@@ -16,6 +16,7 @@ configurator, a scroll story, or a web page with your 3D on it.
 | `product-configurator` | options a shopper picks: colours, finishes, sizes, add-ons, prices |
 | `scroll-story` | a product told in chapters as the page scrolls, a tour, an exploded view |
 | `3d-website` | a web page or a small site with your 3D in it |
+| `floor-plan-to-3d` | a floor plan turned into a furnished 3D house, with areas, dimensions and a walk-through |
 
 ## What you need
 
@@ -44,10 +45,11 @@ claude plugin install meshmax@meshmax-plugins
 - "Make a configurator for the chair in my project: three fabric colours and two leg finishes, each with a price."
 - "Tell this product as a scroll story in five chapters, with an exploded view in the middle."
 - "Make a landing page for my published project with the 3D in the hero, and keep it as a draft."
+- "Here is my floor plan. Build it as a furnished 3D flat, with the room areas, and let visitors walk through it."
 
 ## What the plugin sends, and what it does not
 
-The plugin holds no code: a manifest, the connector's address and four text files of instructions. It runs nothing on
+The plugin holds no code: a manifest, the connector's address and five text files of instructions. It runs nothing on
 your computer and reads none of your files.
 
 When Claude calls a MeshMAX tool, the call goes to MeshMAX (`api.meshmax.app`) under your sign-in and is carried out
