@@ -1,0 +1,13 @@
+{
+  "name": "meshmax",
+  "displayName": "MeshMAX",
+  "version": "1.0.0",
+  "description": "Build 3D in MeshMAX Studio from a chat: detailed models, product configurators, scroll stories and 3D web pages. Connects Claude to your open MeshMAX Studio and teaches it how a 3D artist works there.",
+  "author": { "name": "MeshMAX", "url": "https://meshmax.app" },
+  "homepage": "https://meshmax.app/mcp",
+  "documentationUrl": "https://meshmax.app/mcp",
+  "privacyPolicyUrl": "https://meshmax.app/privacy",
+  "termsOfServiceUrl": "https://meshmax.app/terms",
+  "license": "MIT",
+  "keywords": ["3d", "ar", "modelling", "product-configurator", "scroll-story", "web-pages", "meshmax"]
+}

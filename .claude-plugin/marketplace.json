@@ -1,0 +1,12 @@
+{
+  "name": "meshmax-plugins",
+  "description": "MeshMAX for Claude: the MeshMAX connector and its skills.",
+  "owner": { "name": "MeshMAX", "url": "https://meshmax.app" },
+  "plugins": [
+    {
+      "name": "meshmax",
+      "source": "./",
+      "description": "MeshMAX Studio in Claude: the connector and four skills for detailed models, product configurators, scroll stories and 3D web pages."
+    }
+  ]
+}

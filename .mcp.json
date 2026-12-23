@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "meshmax": {
+      "type": "http",
+      "url": "https://api.meshmax.app/mcp"
+    }
+  }
+}
