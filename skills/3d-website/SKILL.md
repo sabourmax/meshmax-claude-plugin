@@ -1,5 +1,5 @@
 ---
-name: 3d-website
+name: "3d-website"
 description: Make a web page or a small website with live 3D on it, using the MeshMAX connector's page tools — a landing page, a product page, a portfolio page or a launch page that shows the user's MeshMAX 3D project in its hero, in a section, behind the text or as a scroll scene. Use it whenever the user asks MeshMAX for a website, a web page, a landing page, a product page, "put my 3D on a page", a hero with 3D, or wants their 3D project online with words around it.
 ---
 
