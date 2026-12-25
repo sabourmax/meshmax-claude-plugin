@@ -27,18 +27,6 @@ configurator, a scroll story, a web page with your 3D on it, or a furnished hous
 The first time Claude uses the connector, MeshMAX asks you to sign in and allow it. You can disconnect Claude at any
 time in MeshMAX: Dashboard › Account › MeshMAX MCP.
 
-## Install
-
-In Claude Code:
-
-```bash
-claude plugin marketplace add sabourmax/meshmax-claude-plugin
-```
-
-```bash
-claude plugin install meshmax@meshmax-plugins
-```
-
 ## Things to ask
 
 - "Model a realistic desk lamp in my MeshMAX project: a round base, a thin arm, a cone shade, brushed metal."

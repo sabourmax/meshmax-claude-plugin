@@ -1,7 +1,7 @@
 {
   "name": "meshmax",
   "displayName": "MeshMAX",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "description": "Build 3D in MeshMAX Studio from a chat: detailed models, product configurators, scroll stories, 3D web pages and furnished houses from a floor plan. Connects Claude to your open MeshMAX Studio and teaches it how a 3D artist works there.",
   "author": { "name": "MeshMAX", "url": "https://meshmax.app" },
   "homepage": "https://meshmax.app/mcp",
